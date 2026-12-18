@@ -121,8 +121,8 @@ const DATA = {
     color: '#f59e0b',
     tags: ['Electron', 'Rust', 'llama.cpp'],
     role: { en: 'Flagship · Daily driver', zh: '主力作品 · 每天在用' },
-    en: 'The Windows AI command center I live in every day (v1.87.1), built to replace a pile of separate desktop tools. AI agent workspaces, local model and media engines, offline voice/translation/dubbing, plus a file manager, native player, and hardware tuning all run inside 9 crash-isolated pages.',
-    zh: '我每天在用的 Windows AI 中控台（v1.87.1），用一個 App 取代多視窗切換：AI Agent 開發、本機推論與圖影生成、離線語音翻譯配音，到檔案總管、原生播放器與硬體調校全收在一起。9 個分頁各自獨立，一頁當掉不影響其他頁，斷網也能跑完多數功能。',
+    en: 'The desktop AI command center I live in every day (v1.94.1), built Windows-first and now also shipping for macOS and Linux. AI agent workspaces, local model and media engines, offline voice/translation/dubbing, plus a file manager, native player, and hardware tuning all run inside 9 crash-isolated pages.',
+    zh: '我每天在用的桌面 AI 中控台（v1.94.1），以 Windows 為主，現在也有 macOS 與 Linux 版。用一個 App 取代多視窗切換：AI Agent 開發、本機推論與圖影生成、離線語音翻譯配音，到檔案總管、原生播放器與硬體調校全收在一起。9 個分頁各自獨立，一頁當掉不影響其他頁，斷網也能跑完多數功能。',
     pillars: [
       {
         en: {
@@ -137,11 +137,11 @@ const DATA = {
       {
         en: {
           title: 'Local Models, Media & Proxy',
-          body: 'Search Hugging Face GGUFs with a hardware fit check before downloading, install llama.cpp in one click, and auto-benchmark for top speed. Generates images and videos with audio locally via Miroxen, and turns Antigravity and SuperGrok logins into a local OpenAI/Anthropic API.',
+          body: 'Search Hugging Face GGUFs with a hardware fit check before downloading, install llama.cpp in one click, and auto-benchmark for top speed. Generates images and videos with audio locally via Miroxen, and turns Antigravity and Grok CLI logins into a local OpenAI/Anthropic API.',
         },
         zh: {
           title: '本機模型、生圖影與反代',
-          body: '搜 Hugging Face 下載前先算顯卡跑不跑得動，一鍵裝好 llama.cpp 並實測自動調到最快；內嵌 Miroxen 本機生圖與有聲影片。另附本機反向代理，把 Antigravity 與 SuperGrok 訂閱直接轉成標準 OpenAI／Anthropic API 給其他工具呼叫。',
+          body: '搜 Hugging Face 下載前先算顯卡跑不跑得動，一鍵裝好 llama.cpp 並實測自動調到最快；內嵌 Miroxen 本機生圖與有聲影片。另附本機反向代理，把 Antigravity 與 Grok CLI 的登入直接轉成標準 OpenAI／Anthropic API 給其他工具呼叫。',
         },
       },
       {
@@ -270,9 +270,9 @@ const DATA = {
       extra: [{ url: 'https://github.com/RX5950XT/LLM-wiki/releases/latest', en: 'APK', zh: 'APK' }],
       lang: 'TypeScript',
       topic: 'app',
-      tags: ['Next.js', 'Android'],
-      en: 'Send links, PDFs, Office docs, ebooks, or images to AI and let it build a cross-linked Markdown knowledge base stored in your own Google Drive. Includes a web app and an Android app with offline reading, share-sheet import, a knowledge graph, and source-cited Fact Mode.',
-      zh: '把看過的網頁、PDF、Office 文件、電子書和圖片丟給 AI，自動整理成互相串連的個人知識庫，檔案全存在你自己的 Google Drive。有網頁版與 Android App（可離線閱讀、直接從分享選單匯入），內建關聯圖譜與標出原文出處的事實模式。',
+      tags: ['Next.js', 'Android', 'MCP'],
+      en: 'Send links, PDFs, Office docs, ebooks, or images to AI and let it build a cross-linked Markdown knowledge base stored in your own Google Drive. Includes a web app and an Android app with offline reading, share-sheet import, a knowledge graph, and source-cited Fact Mode. Bring your own API key or sign in with ChatGPT or Grok, and let coding agents search your wiki through a read-only MCP server.',
+      zh: '把看過的網頁、PDF、Office 文件、電子書和圖片丟給 AI，自動整理成互相串連的個人知識庫，檔案全存在你自己的 Google Drive。有網頁版與 Android App（可離線閱讀、直接從分享選單匯入），內建關聯圖譜與標出原文出處的事實模式。可自備金鑰或直接用 ChatGPT、Grok 帳號登入，也附唯讀 MCP 伺服器，讓 Claude Code 等 Agent 查你的知識庫。',
     },
     {
       name: 'Portfolio Visualizer',
@@ -308,9 +308,9 @@ const DATA = {
       repo: 'https://github.com/RX5950XT/Strata',
       lang: 'C++',
       topic: 'infra',
-      tags: ['CUDA', '125B MoE', 'Dual GPU'],
-      en: 'Fork of the Strata local AI engine for running huge 125B models like Qwen3.8-Flash-Next on consumer PCs. Adds Windows dual-GPU support (16GB + 8GB) with a shared system RAM cache so 200K+ long contexts run fast without running out of VRAM.',
-      zh: '讓家用電腦也能在本機跑 125B 超大型 AI 模型的推論引擎（Strata 分支，支援 Qwen3.8-Flash-Next 等）。針對 Windows 雙顯卡（16GB＋8GB）加上雙卡分工與系統記憶體快取，讀 200K 超長文章也不爆顯存，吐字速度快上一截。',
+      tags: ['CUDA', 'MoE', 'Dual GPU'],
+      en: 'Fork of the Strata local AI engine tuned for a Windows PC with two mismatched GPUs (16GB + 8GB). The second card shares the model load with system RAM, so Qwen4-35B-A3B runs smoothly at 200K context with image input, and huge 125B models like Qwen3.8-Flash-Next still fit. Kept in sync with upstream releases, with a Traditional Chinese control panel.',
+      zh: '讓家用電腦在本機跑大型 AI 模型的推論引擎（Strata 分支），專為 Windows 雙顯卡（16GB＋8GB）調校：第二張卡和系統記憶體一起分擔模型，Qwen4-35B-A3B 開 200K 超長上下文、還能看圖也跑得順，125B 的 Qwen3.8-Flash-Next 也跑得動。持續跟上官方新版，控制面板有繁體中文。',
     },
     {
       name: 'Miroxen',
